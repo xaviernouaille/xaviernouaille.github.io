@@ -1,0 +1,15 @@
+:root { --rose: #E85D75; --ink: #3B2414; --cream: #FFF6E4; --gold: #F5A524; --muted: #7A6455; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 17px/1.6 'Grandstander', system-ui, sans-serif; }
+header { background: var(--rose); padding: 28px 16px; text-align: center; }
+header a { display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+header img { width: 56px; height: 56px; border-radius: 14px; border: 3px solid var(--ink); }
+header span { font: 32px 'Bagel Fat One', system-ui, sans-serif; text-shadow: 0 2px 0 var(--ink); }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+h1, h2 { font-family: 'Bagel Fat One', system-ui, sans-serif; font-weight: 400; line-height: 1.2; }
+h1 { font-size: 30px; }
+h2 { font-size: 21px; margin-top: 32px; }
+a { color: var(--rose); }
+.lang { font-size: 15px; color: var(--muted); }
+.card { background: #fff; border: 3px solid var(--ink); border-radius: 18px; padding: 16px 20px; margin: 16px 0; }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 16px; }

@@ -1,0 +1,3 @@
+# Doxie Hunt: authorized ad sellers (https://iabtechlab.com/ads-txt/).
+# Replace pub-XXXXXXXXXXXXXXXX with the AdMob publisher id (AdMob › Settings › Account information), then uncomment.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
