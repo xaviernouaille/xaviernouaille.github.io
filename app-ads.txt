@@ -1,2 +1,2 @@
-# Doxie Hunt: authorized ad sellers (https://iabtechlab.com/ads-txt/).
+# Doxie Hunt and Pore Pop: authorized ad sellers (https://iabtechlab.com/ads-txt/).
 google.com, pub-9101921251392129, DIRECT, f08c47fec0942fa0
